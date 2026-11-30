@@ -1,0 +1,6 @@
+pystray
+Pillow
+uiautomation
+psutil
+pyinstaller
+pytest
